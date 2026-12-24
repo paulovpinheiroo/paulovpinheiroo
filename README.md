@@ -69,3 +69,7 @@ Em equipe, desenvolvo sistemas internos e CRMs em repositórios privados, com No
 ## Também por aqui
 
 Estudo [estruturas de dados em C](https://github.com/paulovpinheiroo/Estrutura-de-Dados-C): ponteiros, listas encadeadas e vetores dinâmicos.
+
+## Contato
+
+📫 [paulovpinheiroo@gmail.com](mailto:paulovpinheiroo@gmail.com)
